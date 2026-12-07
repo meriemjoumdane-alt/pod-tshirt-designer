@@ -51,7 +51,7 @@ Selling on more than one platform, or want to go faster? **POD T-Shirt Designer 
 | Listing templates + 14-tag formula | | ✓ |
 | One-command packager: ZIP, CSVs, upload page with Copy buttons | | ✓ |
 
-👉 **Get Pro:** [PRO_LINK](PRO_LINK)
+👉 **Get Pro:** [POD T-Shirt Designer PRO](https://meriemdesignstudio.gumroad.com/l/hymam)
 
 ## Files
 
@@ -86,6 +86,5 @@ MIT. See [LICENSE](LICENSE).
 - لا تحتاج أي خدمة مدفوعة: التصاميم ترسم كرسومات متجهة ثم تصدَّر PNG بخلفية شفافة و300 DPI.
 - فيها 10 تركيبات بصرية مجرَّبة، وقواعد تحميك من العلامات التجارية ومخالفات سياسات المنصات.
 
-**النسخة الاحترافية** تضيف أمازون Merch وRedbubble وEtsy، و35 تصميماً قالبياً جاهزاً، وتقويم المواسم الأمريكية لسنة 2027، وبنك 45 نيش بعبارات أصلية، وأداة تجهيز ملفات الرفع بأمر واحد: [PRO_LINK](PRO_LINK)
-
+**النسخة الاحترافية** تضيف أمازون Merch وRedbubble وEtsy، و35 تصميماً قالبياً جاهزاً، وتقويم المواسم الأمريكية لسنة 2027، وبنك 45 نيش بعبارات أصلية، وأداة تجهيز ملفات الرفع بأمر واحد [النسخة الاحترافية](https://meriemdesignstudio.gumroad.com/l/hymam)
 صممها: Meriem Design Studio
